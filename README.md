@@ -5,9 +5,8 @@ An advanced, end-to-end medical support system designed to assist users in under
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Docker & Docker Compose
-- Python 3.11+
-- OpenAI or Anthropic API key
+- Python 3.10+
+- Olama-mistral
 
 ### Installation
 
@@ -24,8 +23,7 @@ docker-compose up -d
 
 3. **Access the application**
 - Frontend: http://localhost:8501
-- Backend API: http://localhost:8000
-- API Documentation: http://localhost:8000/docs
+- Backend API: http://localhost:8000/api/question/ask
 
 ## 📚 Documentation
 
